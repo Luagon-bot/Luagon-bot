@@ -64,3 +64,7 @@ For questions or help, join the [Luagon Bot Discord server](https://discord.gg/U
 Made by L0l kid and friends. Not affiliated with ScriptBlox, Avis, or Roblox.
 
 © Luagon Bot 2026
+
+
+
+This site will no longer be updated (even if the bot is shut down [assuming it isn't shut down completely]).
